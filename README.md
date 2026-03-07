@@ -1,187 +1,188 @@
-📊 Gyaan Deck – AI Powered PowerPoint Generator
+# 📊 Gyaan Deck – AI Powered PowerPoint Generator
 
-Turn long text, markdown, or notes into a polished PowerPoint presentation automatically.
+Turn **long text, markdown, or notes into a polished PowerPoint presentation automatically.**
 
-Gyaan Deck is a lightweight web application that converts bulk text into a structured and styled PowerPoint deck (.pptx) using an LLM.
-Users can upload their own presentation template and instantly generate slides while preserving fonts, colors, layouts, and images.
+Gyaan Deck is a lightweight web application that converts bulk text into a structured and styled **PowerPoint deck (.pptx)** using an LLM. Users can upload their own presentation template so the generated slides automatically inherit **fonts, colors, layouts, and styles**.
 
-This makes it ideal for:
+---
 
-Research summaries
+## 🎯 Ideal For
 
-Investor pitch decks
+- 📚 Research summaries  
+- 💼 Investor pitch decks  
+- 🎓 Lecture slides  
+- 📑 Reports and documentation  
+- 📊 Business presentations  
 
-Lecture slides
+---
 
-Reports and documentation
+## ✨ Features
 
-Business presentations
+### 📝 Flexible Text Input
+Paste **large chunks of text, markdown, notes, or reports.**
 
-✨ Features
-📝 Flexible Text Input
+### 🎯 Custom Guidance
+Provide a one-line instruction to guide slide generation.
 
-Paste large chunks of text, markdown, notes, or reports.
+Examples:
 
-🎯 Custom Guidance
+- *Make this an investor pitch deck*
+- *Convert this into lecture slides*
+- *Summarize this research paper into slides*
 
-Provide one-line instructions such as:
+### 🔑 Bring Your Own API Key
+Supports multiple LLM providers:
 
-“Make this an investor pitch deck”
-“Convert this into lecture slides”
-“Create a research presentation”
+- OpenAI  
+- Anthropic  
+- Gemini  
+- Other compatible APIs  
 
-🔑 Bring Your Own API Key
+API keys are **never stored or logged**.
 
-Supports external LLM APIs including:
-
-OpenAI
-
-Anthropic
-
-Gemini
-
-Other compatible providers
-
-⚠️ API keys are never stored or logged.
-
-🎨 Template Based Styling
+### 🎨 Template Based Styling
 
 Upload your own:
 
-.pptx
+- `.pptx`
+- `.potx`
 
-.potx
+Generated slides automatically inherit:
 
-The generated slides will inherit fonts, layouts, colors, and styles from your template.
+- Fonts  
+- Layouts  
+- Colors  
+- Styles  
 
-🖼 Template Image Reuse
+from the template.
 
-Existing images from the template are automatically reused when possible.
+### 🖼 Template Image Reuse
+Existing images from the template are **reused automatically when possible**.
 
-⚡ Smart Slide Generation
-
+### ⚡ Smart Slide Generation
 Automatically:
 
-Splits long text into logical slide sections
+- Splits long text into logical slide sections  
+- Generates titles and bullet points  
+- Ensures reasonable slide counts  
 
-Generates titles and bullet points
+### 📥 Instant Download
+Download a **ready-to-use PowerPoint file instantly.**
 
-Ensures reasonable slide counts
+### 🔒 Privacy First
 
-📥 Instant Download
+- No storage of user text  
+- No storage of API keys  
+- No logging of uploaded files  
 
-Get a ready-to-use PowerPoint file immediately.
+---
 
-🔒 Privacy First
+# 🚀 Quick Start
 
-No storage of user text
+## 1️⃣ Clone the repository
 
-No storage of API keys
-
-No logging of uploaded files
-
-🚀 Quick Start
-1️⃣ Clone the repository
+```bash
 git clone https://github.com/Sawarnshivam/ppt_generator.git
 cd ppt_generator
-2️⃣ Install dependencies
+```
 
-Backend uses FastAPI + python-pptx
+---
 
+## 2️⃣ Install dependencies
+
+Backend uses **FastAPI + python-pptx**
+
+```bash
 pip install -r requirements.txt
+```
 
-Frontend is static HTML / JS / CSS, so no build step is required.
+Frontend is **static HTML / JS / CSS**, so no build step is required.
 
-3️⃣ Run the application
+---
+
+## 3️⃣ Run the application
+
+```bash
 uvicorn app:app --reload
+```
 
-Open in browser:
+Open in your browser:
 
+```
 http://localhost:8000
-🖥️ How to Use
+```
 
-Paste your text or markdown
+---
 
-Add optional guidance instruction
+# 🖥️ Usage
 
-Enter your LLM API key
+1. Paste your **text or markdown**
+2. Add optional **guidance instruction**
+3. Enter your **LLM API key**
+4. Upload a **PowerPoint template (.pptx / .potx)**
+5. Click **Generate**
+6. Download your **generated PowerPoint deck**
 
-Upload a PowerPoint template (.pptx / .potx)
+---
 
-Click Generate
+# 🏗️ Architecture
 
-Download your generated PowerPoint deck
+## Frontend
 
-🏗️ Project Architecture
-Frontend
+Built with:
 
-HTML
-
-Tailwind CSS
-
-Vanilla JavaScript
+- HTML  
+- Tailwind CSS  
+- Vanilla JavaScript  
 
 Handles:
 
-Text input
+- Text input
+- Template upload
+- API key input
+- Downloading generated slides
+- UI notifications
 
-Template upload
+---
 
-API key input
-
-Download generated slides
-
-User notifications and progress feedback
-
-Backend (FastAPI)
+## Backend (FastAPI)
 
 Responsible for:
 
-Processing user input
+- Processing user input
+- Splitting text into slide sections
+- Calling LLM APIs
+- Mapping generated content to template layouts
+- Creating PowerPoint slides using **python-pptx**
 
-Splitting text into slide sections
+---
 
-Calling LLM APIs
+# 📂 Project Structure
 
-Mapping generated content onto template layouts
-
-Creating the PowerPoint using python-pptx
-
-📂 Project Structure
+```
 ppt_generator
 │
 ├── app.py
 ├── requirements.txt
 ├── templates/
 ├── static/
-│
 └── README.md
-🌟 Possible Future Enhancements
+```
 
-🗣 Auto-generate speaker notes
+---
 
-📊 Built-in presentation styles (investor pitch, business report, lecture)
+# 🌟 Future Enhancements
 
-👀 Live slide preview
+- 🗣 Auto-generated speaker notes
+- 🎨 Built-in presentation styles
+- 👀 Live slide preview
+- 🔁 Retry logic for unstable APIs
+- 📄 Export to PDF or Google Slides
 
-🔁 Retry logic for unstable LLM APIs
+---
 
-📑 Export to Google Slides / PDF
-
-🧠 Smarter slide structuring
-
-🎯 Use Cases
-
-Students converting research notes → presentations
-
-Founders creating pitch decks
-
-Analysts turning reports → slides
-
-Teachers generating lecture slides
-
-📄 License
+# 📄 License
 
 MIT License
 
-Free to use, modify, and distribute.
+Free to **use, modify, and distribute**.
