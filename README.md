@@ -1,95 +1,187 @@
+📊 Gyaan Deck – AI Powered PowerPoint Generator
 
-# 📊 Gyaan Deck – Auto-Generate a Presentation from Text
+Turn long text, markdown, or notes into a polished PowerPoint presentation automatically.
 
-**Your Text, Your Style – Turn bulk text or markdown into a polished PowerPoint presentation.**
+Gyaan Deck is a lightweight web application that converts bulk text into a structured and styled PowerPoint deck (.pptx) using an LLM.
+Users can upload their own presentation template and instantly generate slides while preserving fonts, colors, layouts, and images.
 
-Gyaan Deck is a lightweight web app that lets anyone paste long-form text (markdown, prose, notes, reports) and instantly convert it into a styled, ready-to-present PowerPoint deck. Simply upload your own template, add optional guidance, and supply your preferred LLM API key — the app will handle the rest.
+This makes it ideal for:
 
----
+Research summaries
 
-## ✨ Features
+Investor pitch decks
 
-* 📝 **Input Options**: Paste large chunks of text, markdown, or prose.
-* 🎯 **Guidance**: Add a one-line instruction for tone or structure (e.g., “make it an investor pitch deck”).
-* 🔑 **Bring Your Own API Key**: Supports OpenAI, Anthropic, Gemini, and more (keys are never stored or logged).
-* 🎨 **Template Reuse**: Upload your `.pptx` or `.potx` template to apply colors, fonts, and layouts.
-* 🖼️ **Image Reuse**: Recycles existing images from your uploaded template.
-* 📥 **Instant Download**: Outputs a new `.pptx` file you can download directly.
-* ⚡ **Smart Splitting**: Automatically divides your text into a reasonable number of slides.
-* 🔒 **Privacy First**: No logging or saving of user text, keys, or files.
+Lecture slides
 
----
+Reports and documentation
 
-## 🚀 Quick Start
+Business presentations
 
-### 1. Clone the repo
+✨ Features
+📝 Flexible Text Input
 
-```bash
-git clone https://github.com/23f1000805/tds-bonus-project-Auto-PPT-Generator-GyaanSetu-Deck.git
-cd tds-bonus-project-Auto-PPT-Generator-GyaanSetu-Deck
-```
+Paste large chunks of text, markdown, notes, or reports.
 
-### 2. Install dependencies
+🎯 Custom Guidance
 
-```bash
-# Backend (Python FastAPI + pptx libraries)
+Provide one-line instructions such as:
+
+“Make this an investor pitch deck”
+“Convert this into lecture slides”
+“Create a research presentation”
+
+🔑 Bring Your Own API Key
+
+Supports external LLM APIs including:
+
+OpenAI
+
+Anthropic
+
+Gemini
+
+Other compatible providers
+
+⚠️ API keys are never stored or logged.
+
+🎨 Template Based Styling
+
+Upload your own:
+
+.pptx
+
+.potx
+
+The generated slides will inherit fonts, layouts, colors, and styles from your template.
+
+🖼 Template Image Reuse
+
+Existing images from the template are automatically reused when possible.
+
+⚡ Smart Slide Generation
+
+Automatically:
+
+Splits long text into logical slide sections
+
+Generates titles and bullet points
+
+Ensures reasonable slide counts
+
+📥 Instant Download
+
+Get a ready-to-use PowerPoint file immediately.
+
+🔒 Privacy First
+
+No storage of user text
+
+No storage of API keys
+
+No logging of uploaded files
+
+🚀 Quick Start
+1️⃣ Clone the repository
+git clone https://github.com/Sawarnshivam/ppt_generator.git
+cd ppt_generator
+2️⃣ Install dependencies
+
+Backend uses FastAPI + python-pptx
+
 pip install -r requirements.txt
 
-# Frontend (served as static HTML/JS/CSS)
-# no build step needed
-```
+Frontend is static HTML / JS / CSS, so no build step is required.
 
-### 3. Run locally
-
-```bash
+3️⃣ Run the application
 uvicorn app:app --reload
-```
 
-Visit: [http://localhost:8000](http://localhost:8000)
+Open in browser:
 
-### 4. Deploy (Railway/Render/Vercel/Heroku)
+http://localhost:8000
+🖥️ How to Use
 
-This app works out-of-the-box on cloud platforms. Just connect your repo and deploy.
+Paste your text or markdown
 
----
+Add optional guidance instruction
 
-## 🖥️ Usage
+Enter your LLM API key
 
-1. Paste your text or markdown.
-2. (Optional) Add a one-line guidance like *“make it a research summary”*.
-3. Paste your LLM API key (OpenAI, Anthropic, Gemini).
-4. Upload a `.pptx` or `.potx` template.
-5. Click **Generate** → Get your styled PowerPoint deck!
+Upload a PowerPoint template (.pptx / .potx)
 
----
+Click Generate
 
-## 🛠️ Architecture
+Download your generated PowerPoint deck
 
-* **Frontend**:
+🏗️ Project Architecture
+Frontend
 
-  * Responsive HTML + Tailwind UI
-  * Handles text input, template upload, and file download
-  * Provides toasts, progress feedback, and history of past generations
+HTML
 
-* **Backend (FastAPI)**:
+Tailwind CSS
 
-  * Accepts text, guidance, API key, and template
-  * Splits input intelligently into slide sections
-  * Maps new content onto the uploaded template’s style, layout, fonts, and images
-  * Generates `.pptx` output using `python-pptx`
+Vanilla JavaScript
 
----
+Handles:
 
-## 🌟 Optional Enhancements
+Text input
 
-* Auto-generate speaker notes
-* Offer prebuilt guidance templates (*sales deck, investor pitch, research summary*)
-* Add live slide previews before download
-* Retry logic + better error handling for unstable APIs
+Template upload
 
----
+API key input
 
-## 📄 License
+Download generated slides
 
-MIT License – free to use, modify, and share.
+User notifications and progress feedback
 
+Backend (FastAPI)
+
+Responsible for:
+
+Processing user input
+
+Splitting text into slide sections
+
+Calling LLM APIs
+
+Mapping generated content onto template layouts
+
+Creating the PowerPoint using python-pptx
+
+📂 Project Structure
+ppt_generator
+│
+├── app.py
+├── requirements.txt
+├── templates/
+├── static/
+│
+└── README.md
+🌟 Possible Future Enhancements
+
+🗣 Auto-generate speaker notes
+
+📊 Built-in presentation styles (investor pitch, business report, lecture)
+
+👀 Live slide preview
+
+🔁 Retry logic for unstable LLM APIs
+
+📑 Export to Google Slides / PDF
+
+🧠 Smarter slide structuring
+
+🎯 Use Cases
+
+Students converting research notes → presentations
+
+Founders creating pitch decks
+
+Analysts turning reports → slides
+
+Teachers generating lecture slides
+
+📄 License
+
+MIT License
+
+Free to use, modify, and distribute.
